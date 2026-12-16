@@ -24,6 +24,21 @@ export const metadata: Metadata = {
   },
   authors: [{ name: "Isidoros Parlamas", url: "https://horistics.ai" }],
   creator: "Isidoros Parlamas",
+  openGraph: {
+    title: "Prosopocracy",
+    description: "Prosopocracy is a government in which citizens exercise power personally, not through representatives.",
+    url: "https://prosopocracy.com",
+    siteName: "Prosopocracy",
+    type: "website",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 627,
+        alt: "Prosopocracy",
+      },
+    ],
+  },
 };
 
 const jsonLd = {
