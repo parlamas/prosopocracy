@@ -30,14 +30,6 @@ export const metadata: Metadata = {
     url: "https://prosopocracy.com",
     siteName: "Prosopocracy",
     type: "website",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 627,
-        alt: "Prosopocracy",
-      },
-    ],
   },
 };
 
